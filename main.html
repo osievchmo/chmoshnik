@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Досье на дегенерата"</title>
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #1a1a1a;
+            color: #00ff00;
+            margin: 0;
+            padding: 20px;
+            border: 2px solid #00ff00;
+            box-sizing: border-box;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            border: 1px dashed #00ff00;
+            padding: 20px;
+        }
+        h1, h2 {
+            text-align: center;
+            text-transform: uppercase;
+            text-shadow: 0 0 5px #00ff00;
+        }
+        .bio-section {
+            margin-bottom: 20px;
+        }
+        .bio-section h3 {
+            border-bottom: 1px solid #00ff00;
+            padding-bottom: 5px;
+        }
+        .fact-list {
+            list-style-type: '>';
+            padding-left: 20px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.8em;
+            color: #00cc00;
+        }
+        img {
+            display: block;
+            margin: 20px auto;
+            max-width: 100%;
+            border: 1px solid #00ff00;
+        }
+        .interactive-section {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #00ff00;
+        }
+        .interactive-section button {
+            background-color: transparent;
+            color: #00ff00;
+            border: 1px solid #00ff00;
+            padding: 10px 20px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .interactive-section button:hover {
+            background-color: #00ff00;
+            color: #1a1a1a;
+        }
+        #secret-text {
+            margin-top: 20px;
+            font-size: 1.1em;
+            text-shadow: 0 0 3px #00ff00;
+            white-space: pre-wrap;
+        }
+        
+        /* Медиазапросы для адаптации под мобильные устройства */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+                font-size: 14px;
+            }
+            
+            .container {
+                padding: 10px;
+                border: none; /* Убираем рамку, чтобы она не мешала на маленьких экранах */
+            }
+            
+            h1, h2 {
+                font-size: 1.5em; /* Уменьшаем размер заголовков */
+            }
+            
+            .fact-list {
+                padding-left: 15px; /* Уменьшаем отступ */
+            }
+            
+            .interactive-section button {
+                padding: 15px 25px; /* Увеличиваем область нажатия */
+                font-size: 1.2em;
+            }
+            
+            .footer {
+                font-size: 0.7em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Досье на дегенерата</h1>
+        <p style="text-align: center;">Досье, составленное по моей гениальной методике. Изучайте, пока не ослепнете от света знаний, сука.</p>
+
+        <img src="osipov.jpg" alt="Изображение объекта">
+
+        <div class="bio-section">
+            <h2>Кодовое имя: Илья Осиев</h2>
+            <h3>Статистика жизненного цикла:</h3>
+            <ul class="fact-list">
+                <li><strong>Дата активации:</strong> Дата Рождения неизвестна. Вероятно, произошло в результате спонтанного деления амебы.</li>
+                <li><strong>Уровень интеллекта:</strong> -98. Это довольно важный аспект, который показывает, что его мозг работает на отрицательном уровне.</li>
+                <li><strong>Основная тактика:</strong> "Ковбойская тактика", "Грязный прием 'Мыло в лицо'", "Беспорядочный бег".</li>
+                <li><strong>Предпочитаемый вид дегенерации:</strong> Брызгать мылом в ебало и портить чужую одежду.</li>
+            </ul>
+        </div>
+
+        <div class="bio-section">
+            <h2>Анализ поведенческих паттернов:</h2>
+            <p>Объект Илья Осиев демонстрирует крайне нестабильное, так называемое, "антисоциальное поведение". Собственно говоря, его основная тактика в реальной жизни состоит в том, чтобы использовать бытовые средства для нападения на окружающих. Его действия, такие как разбрызгивание мыла на чужие футболки, не имеют никакой логической или тактической основы. Это доказывает его полную умственную и моральную несостоятельность. Он, как и любой типичный дегенерат, не способен оценить ущерб, который наносит своим, так называемым, "поступком", что, собственно говоря, подтверждает его полную беспомощность.</p>
+        </div>
+
+        <div class="bio-section">
+            <h2>Заключение:</h2>
+            <p>На основе вышеизложенных данных, я, великий аналитик, с прискорбием констатирую, что данный индивид является типичным представителем так называемого 'потерянного поколения'. Его шансы на успех в любой области, кроме разложения, стремятся к абсолютному нулю. Мне даже жалко тратить на него время, но научный прогресс требует жертв. Надеюсь, это досье поможет вам понять, насколько он ничтожен.</p>
+        </div>
+
+    </div>
+
+    <div class="interactive-section">
+        <button id="activateButton">Нажми</button>
+        <p id="secret-text" style="display: none;"></p>
+    </div>
+    
+    <div class="footer">
+        © 2025 Лаборатория имени Тони Карпаччо. Все права на гениальность защищены.
+    </div>
+
+    <script>
+        document.getElementById('activateButton').addEventListener('click', function() {
+            var secretTextElement = document.getElementById('secret-text');
+            secretTextElement.textContent = 'Ошибка 404: Мозг не найден. Сервер "Илья Осиев" не отвечает на запросы. Похоже, он перегружен бессмысленными действиями и беспорядочным бегом. Пожалуйста, перезапустите свою жизнь и попробуйте снова, или обратитесь к родителям, чтобы они исправили твой, так называемый, "фатальный баг"';
+            secretTextElement.style.display = 'block';
+        });
+    </script>
+</body>
+</html>
